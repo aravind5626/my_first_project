@@ -1,0 +1,22 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Aravind's Website</title>
+</head>
+<body>
+
+    <h1>Hello, World! 👋</h1>
+
+    <h2>I'm Aravind</h2>
+
+    <p>Welcome to my first website.</p>
+
+    <h2>About Me</h2>
+    <p>I am a B.Tech student.</p>
+
+    <h2>My Dream</h2>
+    <p>I want to become a successful software developer.</p>
+
+</body>
+</html>
